@@ -1,0 +1,17 @@
+{
+   "name": "socketio-cors",
+   "version": "1.0.0",
+   "description": "My first Socket.IO app",
+   "author": "han-wong",
+   "dependencies": {
+      "express": "^5.0.0",
+      "socket.io": "^4.8.1"
+   },
+   "license": "MIT",
+   "main": "index.js",
+   "private": false,
+   "scripts": {
+      "start": "node --watch --env-file=.env index.js"
+   },
+   "type": "module"
+}
